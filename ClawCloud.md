@@ -1,4 +1,4 @@
-# 注册网址
+# 注册网址【推荐：★★★★★】
 > [run.claw.cloud](https://run.claw.cloud/)
 
 > 云原生应用部署和运行平台（PaaS）  
