@@ -1,5 +1,5 @@
 
-# 1.注册地址
+# 1.注册地址【推荐：★★★★】
 > [betadash.lunes.host](https://betadash.lunes.host)
 > Lunes托管服务平台  
 > 免费  
