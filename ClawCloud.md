@@ -1,4 +1,4 @@
-# Registered address
+# 注册网址
 > [run.claw.cloud](https://run.claw.cloud/)
 
 > 云原生应用部署和运行平台（PaaS）  
