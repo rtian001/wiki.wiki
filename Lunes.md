@@ -1,4 +1,4 @@
-# 注册地址
+# 1.注册地址
 > [betadash.lunes.host](https://betadash.lunes.host)
 
 ## 创建服务器步骤
@@ -10,7 +10,7 @@
 2. 选择创建服务器，进入服务器管理页面
 
 
-# 服务器管理面板
+# 2.服务器管理面板
 > [ctrl.lunes.host](https://ctrl.lunes.host/)
 
 ## 配置服务器步骤
