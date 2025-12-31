@@ -50,7 +50,7 @@ bash <(curl -sL https://128877.xyz/lunes.sh)
 exit
 ```
 6. 测试: 访问web
-<img width="1521" height="1063" alt="image" src="https://github.com/user-attachments/assets/5380160a-39a4-4f3f-851c-5d80b1c5d61a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5380160a-39a4-4f3f-851c-5d80b1c5d61a" />
 
 > 根据服务器Address:node11.lunes.host:3333 访问web页面；正常访问则安装成功。  
 > http://node11.lunes.host:3333/running 查看节点运行状态（默认未启动Hysteria2服务）   
