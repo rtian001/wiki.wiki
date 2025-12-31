@@ -1,5 +1,13 @@
+
 # 1.注册地址
 > [betadash.lunes.host](https://betadash.lunes.host)
+> Lunes托管服务平台  
+> 免费  
+> ***15天主页登录（有Cloudflare人机验证,暂自动登录无脚本）***  
+> 多区域可选  
+> 支持多种开发环境  
+> 共享IP，仅开发1个端口（支持TCP和UDP）  
+> 可部署Hysteria2、Tuic、V2ray等节点；无流量限制，无高负载限制
 
 ## 创建服务器步骤
 1. Create Server-- 
