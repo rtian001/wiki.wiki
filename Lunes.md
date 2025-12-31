@@ -30,8 +30,15 @@
 
 ## 配置服务器步骤
 1. 导航栏---Dashboard---选择服务器
+<img width="1552" height="311" alt="image" src="https://github.com/user-attachments/assets/46ee0302-bf7f-4d94-9a0b-d541bda355a4" />
+<img width="1538" height="1076" alt="image" src="https://github.com/user-attachments/assets/1cbf4b30-ad28-4a6f-9b77-8b525e064454" />
+
 2. ***配置服务器---Startup---Variables【Startup Command】填写： `bash`***
+<img width="1516" height="706" alt="image" src="https://github.com/user-attachments/assets/e8104a4e-d967-40aa-b526-0f6d1430b2a9" />
+
 3. 启动服务器---Console---Start
+<img width="1519" height="1069" alt="image" src="https://github.com/user-attachments/assets/032e02b9-4591-4f3e-b562-67bf7313dd76" />
+
 4. 安装Hysteria2：命令栏中输入
 ```
 bash <(curl -sL https://128877.xyz/lunes.sh)
@@ -43,6 +50,8 @@ bash <(curl -sL https://128877.xyz/lunes.sh)
 exit
 ```
 6. 测试: 访问web
+<img width="1521" height="1063" alt="image" src="https://github.com/user-attachments/assets/5380160a-39a4-4f3f-851c-5d80b1c5d61a" />
+
 > 根据服务器Address:node11.lunes.host:3333 访问web页面；正常访问则安装成功。  
 > http://node11.lunes.host:3333/running 查看节点运行状态（默认未启动Hysteria2服务）   
 > http://node11.lunes.host:3333/start 启动Hysteria2服务  
