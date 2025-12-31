@@ -16,7 +16,7 @@
 ## 配置服务器步骤
 1. 导航栏---Dashboard---选择服务器
 2. ***配置服务器---Startup---Variables【Startup Command】填写： `bash`***
-3. 其他服务器---Console---Start
+3. 启动服务器---Console---Start
 4. 安装Hysteria2：命令栏中输入
 ```
 bash <(curl -sL https://128877.xyz/lunes.sh)
