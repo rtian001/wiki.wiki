@@ -2,7 +2,12 @@
 > [betadash.lunes.host](https://betadash.lunes.host)
 
 ## 创建服务器步骤
-1. 
+1. Create Server-- 
+name：自定义；
+Node：选择1德国,2美国东,6美国西
+Software：选择 Python generic
+2. 选择创建服务器，进入服务器管理页面
+
 
 # 服务器管理面板
 > [ctrl.lunes.host](https://ctrl.lunes.host/)
