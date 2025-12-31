@@ -1,4 +1,4 @@
-# 注册网址
+# 注册网址【推荐：★★★】
 > [render.com](https://render.com)
 
 > 使用github部署  
